@@ -77,8 +77,7 @@ class SkydiveSignaling(
             val request =
                 access
                     .authorize(Request.Builder().url(endpointUrl))
-                    .header("User-Agent", "Skydive/1.0 (macOS) SkydiveEvents/1")
-                    .header("OAI-Client-Version", "26.1213.1002518")
+                    .header("User-Agent", "Freefall/0.13.1-dev (Android) SkydiveEvents/1")
                     .post(payload(offer, goal, display, supportsPinch).toString().toRequestBody("application/json".toMediaType()))
                     .build()
             val submitted = AtomicBoolean()
